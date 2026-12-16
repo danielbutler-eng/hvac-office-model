@@ -1,0 +1,7 @@
+Heating design load: 106714 Btu/h (22.2 Btu/h-ft2)
+Cooling design load: 125699 Btu/h = 10.47 tons, SHR 0.82, peak hour 14
+Transient sensible cooling peak: 93042 Btu/h (9.8% below steady state)
+Setback at 1.00x capacity: warm-up start 1:30, design-day saving 2.9%
+Setback at 1.25x capacity: warm-up start 3:15, design-day saving 3.5%
+Setback at 1.50x capacity: warm-up start 4:45, design-day saving 4.3%
+Heat pump balance point 4.5 F; backup 9.9 kW at -10 F
